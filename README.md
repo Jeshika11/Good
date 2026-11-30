@@ -1,2 +1,2 @@
 # Good
-I am good./upload 
+I am good/upload 
